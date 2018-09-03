@@ -11,7 +11,7 @@ aliases:
 descriptions:
     en: someone who treats diseases.
 ```
-## place-x
+## castleconnolly.com
 ```yaml
 ClinicalInterests: {'*': '_:clinical-interests#string'}          
 DegreeName: {'*': '_:education-degree#string'}                                                     
